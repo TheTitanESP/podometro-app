@@ -1,23 +1,24 @@
 # Podómetro
 
-Podómetro para Android, sencillo y sin anuncios. Enseña los pasos del día y su equivalencia en km, en la app y en un widget, en solo **62 KB**.
+Podómetro para Android, sencillo y sin anuncios. Enseña los pasos del día y su equivalencia en km, en la app y en un widget, en unos **75 KB**.
 
 **[Descargar la última versión](../../releases/latest)** · Android 14 o superior
 
 ## Qué ofrece
 
 - **Pasos de hoy** con tu objetivo diario, los km y las calorías aproximadas.
+- **Anillo cometa**: la cola crece con tus pasos y, al cumplir el objetivo, el anillo se enciende entero.
 - **Racha**: los días seguidos que llevas cumpliendo el objetivo.
 - **Últimos 7 días** en barras, con una marca en los días cumplidos.
 - **Mes actual** en un calendario, con la media diaria y tu mejor día. Toca un día para ver sus pasos y sus km.
-- **Widget** de varios tamaños, con un botón para actualizarlo al momento. Desde su engranaje se cambia la opacidad del fondo y se muestra u oculta la hora de la última lectura.
+- **Widget** de varios tamaños, con un botón para actualizarlo al momento. Desde su engranaje se cambia la opacidad del fondo y se ocultan la hora, el botón o el propio engranaje.
 - A las 00:00 los pasos vuelven a 0.
 
 ## Batería y privacidad
 
 - Los pasos los cuenta Android con el sensor del móvil. La app solo los lee: no usa GPS ni un servicio permanente.
 - El widget se actualiza cada 15 minutos, más o menos, y nunca despierta el móvil para hacerlo.
-- No tiene permiso para usar internet, así que no puede enviar nada. Sin anuncios, sin cuenta y sin rastreo.
+- Solo se conecta a internet cuando pulsas «Buscar actualización», para mirar si hay una versión nueva en GitHub y descargarla. No envía tus pasos ni tus ajustes. Sin anuncios, sin cuenta y sin rastreo.
 - Los ajustes y los pasos de cada día se guardan en el móvil. Pueden ir en la copia de seguridad de Android, si la tienes activada.
 
 ## Instalar y actualizar
@@ -29,13 +30,14 @@ Podómetro para Android, sencillo y sin anuncios. Enseña los pasos del día y s
 
 Android empieza a contar cuando das el permiso, así que el primer día sale incompleto. Si la app te pide actualizar Android, instala las actualizaciones pendientes del sistema y de Google Play.
 
-La app no busca versiones nuevas, porque no se conecta a internet. Para actualizarla, descarga el APK nuevo y ábrelo: no se pierde nada.
+Para actualizarla, pulsa **Ajustes > Buscar actualización**. Si tienes la 1.0, que no lleva ese botón, descarga el APK nuevo y ábrelo. En los dos casos se instala encima y no se pierde nada.
 
 ## Permisos
 
 - **Leer los pasos**: para enseñarlos en la app.
 - **Leerlos en segundo plano**: para que el widget se actualice con la app cerrada.
 - **Alarma exacta**: para poner el widget a 0 a las 00:00. Android la concede solo y no da acceso a ningún dato.
+- **Internet e instalar apps**: solo para «Buscar actualización». La primera vez, Android te pide permitir que instale apps.
 
 Los km y las calorías son estimaciones: salen de los pasos, tu zancada y tu peso.
 
