@@ -12,6 +12,7 @@ Podómetro para Android, sencillo y sin anuncios. Enseña los pasos del día y s
 - **Últimos 7 días** en barras, con una marca en los días cumplidos.
 - **Mes actual** en un calendario, con la media diaria y tu mejor día. Toca un día para ver sus pasos y sus km.
 - **Widget** de varios tamaños, con un botón para actualizarlo al momento. Desde su engranaje se cambia la opacidad del fondo y se ocultan la hora, el botón o el propio engranaje.
+- **Con H2O**: puede dar los pasos de cada día a [H2O](https://github.com/TheTitanESP/h2o-app), la app de avisos para beber agua, si lo eliges allí.
 - A las 00:00 los pasos vuelven a 0.
 
 ## Batería y privacidad
@@ -19,6 +20,7 @@ Podómetro para Android, sencillo y sin anuncios. Enseña los pasos del día y s
 - Los pasos los cuenta Android con el sensor del móvil. La app solo los lee: no usa GPS ni un servicio permanente.
 - El widget se actualiza cada 15 minutos, más o menos, y nunca despierta el móvil para hacerlo.
 - Solo se conecta a internet cuando pulsas «Buscar actualización», para mirar si hay una versión nueva en GitHub y descargarla. No envía tus pasos ni tus ajustes. Sin anuncios, sin cuenta y sin rastreo.
+- Ninguna otra app puede leer los pasos desde Podómetro, salvo H2O.
 - Los ajustes y los pasos de cada día se guardan en el móvil. Pueden ir en la copia de seguridad de Android, si la tienes activada.
 
 ## Instalar y actualizar
